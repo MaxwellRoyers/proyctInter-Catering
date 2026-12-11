@@ -166,15 +166,15 @@ erDiagram
     USUARIO ||--o{ ALBARAN : registra
     USUARIO ||--o{ HISTORIAL : realiza
     PROVEEDOR ||--o{ ALBARAN : entrega
-    ALBARAN ||--|{ LINEA_ALBARAN : contiene
-    PRODUCTO ||--o{ LINEA_ALBARAN : "se recibe en"
-    LINEA_ALBARAN ||--o{ EXISTENCIA : "da lugar a"
+    ALBARAN ||--|{ DETALLE_ALBARAN : contiene
+    PRODUCTO ||--o{ DETALLE_ALBARAN : "se recibe en"
+    DETALLE_ALBARAN ||--o{ EXISTENCIA : "da lugar a"
     ESCANDALLO ||--|{ ESCANDALLO_INGREDIENTE : lleva
     PRODUCTO ||--o{ ESCANDALLO_INGREDIENTE : "se usa en"
     ESCANDALLO ||--o{ ETIQUETA : "se etiqueta con"
     ALBARAN ||--o| FACTURA : "se factura en"
-    FACTURA ||--|{ LINEA_FACTURA : contiene
-    LINEA_ALBARAN ||--o| LINEA_FACTURA : "tiene precio en"
+    FACTURA ||--|{ DETALLE_FACTURA : contiene
+    DETALLE_ALBARAN ||--o| DETALLE_FACTURA : "tiene precio en"
 
     USUARIO {
         int id PK
@@ -205,7 +205,7 @@ erDiagram
         int creado_por FK
         datetime creado_en
     }
-    LINEA_ALBARAN {
+    DETALLE_ALBARAN {
         int id PK
         int albaran_id FK
         int producto_id FK
@@ -214,7 +214,7 @@ erDiagram
     }
     EXISTENCIA {
         int id PK
-        int linea_albaran_id FK
+        int detalle_albaran_id FK
         enum tipo_almacen "FRIO, SECO, CONGELADO"
         decimal cantidad_actual
     }
@@ -246,10 +246,10 @@ erDiagram
         date fecha
         decimal total
     }
-    LINEA_FACTURA {
+    DETALLE_FACTURA {
         int id PK
         int factura_id FK
-        int linea_albaran_id FK
+        int detalle_albaran_id FK
         decimal cantidad
         decimal precio_unitario
     }
@@ -271,27 +271,27 @@ erDiagram
 | **PROVEEDOR** | Empresas que suministran la materia prima | `nombre`, `cif` | 1.0 |
 | **PRODUCTO** | Catálogo de materias primas (tomate, aceite…) | `nombre`, `unidad`, `tipo_almacen` habitual | 1.0 |
 | **ALBARAN** | Cabecera del albarán: de quién y cuándo | `num_referencia`, `proveedor_id`, `fecha_recepcion`, `estado`, `creado_por`, `creado_en` | 1.0 |
-| **LINEA_ALBARAN** | Cada producto que viene en un albarán | `producto_id`, `cantidad`, `fecha_caducidad` | 1.0 |
+| **DETALLE_ALBARAN** | Cada producto que viene en un albarán | `producto_id`, `cantidad`, `fecha_caducidad` | 1.0 |
 | **HISTORIAL** | Registro de operaciones (quién, qué, cuándo) | `usuario_id`, `fecha`, `entidad`, `entidad_id`, `accion` | 1.0 |
-| **EXISTENCIA** | Lo que hay ahora en cada almacén (stock por lote) | `linea_albaran_id`, `tipo_almacen`, `cantidad_actual` | 1.1 |
+| **EXISTENCIA** | Lo que hay ahora en cada almacén (stock por lote) | `detalle_albaran_id`, `tipo_almacen`, `cantidad_actual` | 1.1 |
 | **ESCANDALLO** | Ficha técnica de un plato | `num_referencia`, `nombre`, `raciones`, `elaboracion`, fechas | 1.2 |
 | **ESCANDALLO_INGREDIENTE** | Qué materias primas lleva un escandallo y cuánto | `escandallo_id`, `producto_id`, `cantidad` | 1.2 |
 | **ETIQUETA** | Identificación de un producto elaborado | `escandallo_id`, `num_referencia`, fechas | 1.2 |
 | **FACTURA** | Factura del proveedor asociada a un albarán | `num_factura`, `albaran_id`, `fecha`, `total` | 1.4 |
-| **LINEA_FACTURA** | Precio de cada línea del albarán facturada | `linea_albaran_id`, `cantidad`, `precio_unitario` | 1.4 |
+| **DETALLE_FACTURA** | Precio de cada línea del albarán facturada | `detalle_albaran_id`, `cantidad`, `precio_unitario` | 1.4 |
 
 ## 7.3. Relaciones
 
 | Relación | Cardinalidad | Explicación |
 |---|---|---|
 | PROVEEDOR → ALBARAN | 1 : N | Un proveedor entrega muchos albaranes; cada albarán es de un proveedor. |
-| ALBARAN → LINEA_ALBARAN | 1 : N | Un albarán trae varios productos. |
-| PRODUCTO → LINEA_ALBARAN | 1 : N | Un producto aparece en muchos albaranes. |
-| LINEA_ALBARAN → EXISTENCIA | 1 : N | Lo recibido entra en almacén; se puede repartir o mover. Así cada existencia sabe de qué entrega viene (**trazabilidad**). |
+| ALBARAN → DETALLE_ALBARAN | 1 : N | Un albarán trae varios productos. |
+| PRODUCTO → DETALLE_ALBARAN | 1 : N | Un producto aparece en muchos albaranes. |
+| DETALLE_ALBARAN → EXISTENCIA | 1 : N | Lo recibido entra en almacén; se puede repartir o mover. Así cada existencia sabe de qué entrega viene (**trazabilidad**). |
 | ESCANDALLO ↔ PRODUCTO | N : M | Un escandallo lleva muchos productos y un producto está en muchos escandallos → tabla intermedia **ESCANDALLO_INGREDIENTE** con la `cantidad`. |
 | ESCANDALLO → ETIQUETA | 1 : N | Cada vez que se elabora un plato se genera su etiqueta. |
 | ALBARAN → FACTURA | 1 : 0..1 | Un albarán se factura como mucho una vez. |
-| FACTURA → LINEA_FACTURA | 1 : N | Cada línea de factura pone precio a una línea del albarán. |
+| FACTURA → DETALLE_FACTURA | 1 : N | Cada línea de factura pone precio a una línea del albarán. |
 | USUARIO → ALBARAN / HISTORIAL | 1 : N | Quién registró cada albarán y cada operación. |
 
 ## 7.4. Decisiones tomadas en este borrador
@@ -310,7 +310,7 @@ erDiagram
 |---|---|
 | ¿Quién **da de alta** usuarios, proveedores, productos, escandallos y etiquetas? Los requisitos solo hablan de consultar y modificar. | Nuevo perfil o datos iniciales cargados |
 | ¿Al registrar un albarán la mercancía **entra sola en el almacén** o se registra aparte? | `EXISTENCIA` |
-| ¿De dónde sale el **precio de compra** para el coste del escandallo si aún no hay factura? | `LINEA_FACTURA` / `PRODUCTO` |
+| ¿De dónde sale el **precio de compra** para el coste del escandallo si aún no hay factura? | `DETALLE_FACTURA` / `PRODUCTO` |
 | ¿Cuánto dura el **plazo** para modificar o cancelar (RF10)? | Regla de negocio |
 | ¿Cómo es el **mecanismo de aprobación** de cambios pedidos por cocineros (RF48)? | Posible tabla `SOLICITUD_CAMBIO` |
 | ¿Se quiere saber **qué lote concreto** se usó en cada producto elaborado? | Posible tabla `ETIQUETA_LOTE` |
