@@ -1,0 +1,400 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<project name="Sistema de gestión de un catering" company="Proyecto Intermodular - 2.º DAW" webLink="" view-date="2027-01-27" view-index="0" version="3.4.3401" locale="es">
+    <description>Planificación editable del proyecto. Periodo indicado: 27/01/2027 a 09/02/2027. Estimaciones provisionales. La V1.0 es el MVP; V1.1-V1.4 son ampliaciones planificadas. Revisar fechas, cargas y alcance con el equipo antes de entregar.</description>
+    <view zooming-state="default:6" id="gantt-chart">
+        <field id="tpd3" name="Name" width="280" order="0" />
+        <field id="tpd4" name="Begin date" width="105" order="1" />
+        <field id="tpd5" name="End date" width="105" order="2" />
+        <field id="tpd12" name="Cost" width="65" order="3" />
+        <field id="tpc0" name="Is done" width="80" order="4" />
+        <timeline>49</timeline>
+        <option id="taskLabelUp" value="tpd3" />
+        <option id="taskLabelDown" value="" />
+        <option id="taskLabelLeft" value="" />
+        <option id="taskLabelRight" value="" />
+    </view>
+    <view id="resource-table" />
+    <calendars>
+        <day-types>
+            <day-type id="0" />
+            <day-type id="1" />
+            <default-week id="1" name="default" sun="1" mon="0" tue="0" wed="0" thu="0" fri="0" sat="1" />
+            <only-show-weekends value="false" />
+            <overriden-day-types />
+            <days />
+        </day-types>
+    </calendars>
+    <tasks empty-milestones="true">
+        <taskproperties>
+            <taskproperty id="tpd0" name="type" type="default" valuetype="icon" />
+            <taskproperty id="tpd1" name="priority" type="default" valuetype="icon" />
+            <taskproperty id="tpd2" name="info" type="default" valuetype="icon" />
+            <taskproperty id="tpd3" name="name" type="default" valuetype="text" />
+            <taskproperty id="tpd4" name="begindate" type="default" valuetype="date" />
+            <taskproperty id="tpd5" name="enddate" type="default" valuetype="date" />
+            <taskproperty id="tpd6" name="duration" type="default" valuetype="int" />
+            <taskproperty id="tpd7" name="completion" type="default" valuetype="int" />
+            <taskproperty id="tpd8" name="coordinator" type="default" valuetype="text" />
+            <taskproperty id="tpd9" name="predecessorsr" type="default" valuetype="text" />
+            <taskproperty id="tpc0" name="Is done" type="custom" valuetype="boolean" defaultvalue="false" />
+        </taskproperties>
+        <task id="1" uid="8415957cab5d481da2fb9b34969c9de5" name="1. Análisis y diseño" meeting="false" start="2027-01-27" duration="3" complete="0" expand="true">
+            <customproperty taskproperty-id="tpc0" value="false" />
+            <task id="2" uid="a8ad2464fc3742f7a3eaee53a4bed763" name="Entrevista y recopilación de necesidades del cliente" meeting="false" start="2027-01-27" duration="1" complete="100" expand="true">
+                <notes>Trabajo previo de análisis.</notes>
+                <customproperty taskproperty-id="tpc0" value="true" />
+            </task>
+            <task id="3" uid="865a5e8e26464735b536e9599b2435d4" name="Definición y revisión de requisitos funcionales" meeting="false" start="2027-01-27" duration="2" complete="100" expand="true">
+                <notes>Incluye los 50 requisitos funcionales.</notes>
+                <customproperty taskproperty-id="tpc0" value="true" />
+                <depend id="2" type="2" difference="0" hardness="Strong" />
+            </task>
+            <task id="4" uid="15b9ecf868eb4a5ba1a870d916717ef7" name="Revisión de requisitos no funcionales" meeting="false" start="2027-01-28" duration="1" complete="100" expand="true">
+                <customproperty taskproperty-id="tpc0" value="true" />
+                <depend id="3" type="2" difference="0" hardness="Strong" />
+            </task>
+            <task id="5" uid="729d7d16df694842911f676b2fcb0033" name="Diseño de arquitectura y estructura de la aplicación" meeting="false" start="2027-01-28" duration="2" complete="100" expand="true">
+                <customproperty taskproperty-id="tpc0" value="true" />
+                <depend id="3" type="2" difference="0" hardness="Strong" />
+            </task>
+            <task id="6" uid="c19362641f55425abdfac3226c15583f" name="Diseño lógico de la base de datos" meeting="false" start="2027-01-29" duration="1" complete="100" expand="true">
+                <customproperty taskproperty-id="tpc0" value="true" />
+                <depend id="5" type="2" difference="0" hardness="Strong" />
+            </task>
+            <task id="7" uid="9827ad5160a847e6b149409488e905fb" name="Diseño de interfaces y navegación" meeting="false" start="2027-01-29" duration="1" complete="100" expand="true">
+                <customproperty taskproperty-id="tpc0" value="true" />
+                <depend id="5" type="2" difference="0" hardness="Strong" />
+            </task>
+            <task id="8" uid="e9441c497cef4025b97bc21644852969" name="Plan de versiones y definición del MVP" meeting="false" start="2027-01-29" duration="1" complete="100" expand="true">
+                <notes>V1.0 como MVP; V1.1 a V1.4 como ampliaciones.</notes>
+                <customproperty taskproperty-id="tpc0" value="true" />
+                <depend id="3" type="2" difference="0" hardness="Strong" />
+            </task>
+        </task>
+        <task id="9" uid="82d3749b91e74e068509d762f2768d6c" name="2. Preparación del entorno e infraestructura" meeting="false" start="2027-01-29" duration="4" complete="0" expand="true">
+            <customproperty taskproperty-id="tpc0" value="false" />
+            <task id="10" uid="a4bfabac3c3a436c9fc9d3d9fae7dcf7" name="Preparación del entorno de desarrollo" meeting="false" start="2027-01-29" duration="1" complete="0" expand="true">
+                <customproperty taskproperty-id="tpc0" value="false" />
+                <depend id="5" type="2" difference="0" hardness="Strong" />
+            </task>
+            <task id="11" uid="e81bd7d73a88407494386a6ca269ad2c" name="Creación y configuración del servidor" meeting="false" start="2027-02-01" duration="1" complete="0" expand="true">
+                <customproperty taskproperty-id="tpc0" value="false" />
+                <depend id="10" type="2" difference="0" hardness="Strong" />
+            </task>
+            <task id="12" uid="6be8f810b66b474ba349244adcf17e0c" name="Configuración del alojamiento y despliegue" meeting="false" start="2027-02-02" duration="1" complete="0" expand="true">
+                <customproperty taskproperty-id="tpc0" value="false" />
+                <depend id="11" type="2" difference="0" hardness="Strong" />
+            </task>
+            <task id="13" uid="4505156c750643c1b1a91b0e77baa102" name="Configuración de conexión aplicación-servidor" meeting="false" start="2027-02-03" duration="1" complete="0" expand="true">
+                <customproperty taskproperty-id="tpc0" value="false" />
+                <depend id="12" type="2" difference="0" hardness="Strong" />
+            </task>
+        </task>
+        <task id="14" uid="efba0b62c4584fe6a09d43d94796def6" name="3. Desarrollo de la base de datos" meeting="false" start="2027-01-29" duration="6" complete="0" expand="true">
+            <customproperty taskproperty-id="tpc0" value="false" />
+            <task id="15" uid="94a13885ebb74733968c4ca2233ef7db" name="Creación de la base de datos y esquema inicial" meeting="false" start="2027-01-29" duration="1" complete="0" expand="true">
+                <customproperty taskproperty-id="tpc0" value="false" />
+                <depend id="6" type="2" difference="0" hardness="Strong" />
+            </task>
+            <task id="16" uid="c01f4f9bc7c44eed94ddad19310f65d9" name="Tablas de usuarios y perfiles profesionales" meeting="false" start="2027-02-01" duration="1" complete="0" expand="true">
+                <customproperty taskproperty-id="tpc0" value="false" />
+                <depend id="15" type="2" difference="0" hardness="Strong" />
+            </task>
+            <task id="17" uid="994e2679495242b980ac5debdd22059f" name="Tablas de proveedores, productos y recepciones" meeting="false" start="2027-02-02" duration="1" complete="0" expand="true">
+                <customproperty taskproperty-id="tpc0" value="false" />
+                <depend id="15" type="2" difference="0" hardness="Strong" />
+            </task>
+            <task id="18" uid="bff3cea91eda445ba216e195bbb5c7b2" name="Tablas de almacenes y existencias" meeting="false" start="2027-02-03" duration="1" complete="0" expand="true">
+                <customproperty taskproperty-id="tpc0" value="false" />
+                <depend id="17" type="2" difference="0" hardness="Strong" />
+            </task>
+            <task id="19" uid="16469499c74d4a31b6999989565727a2" name="Tablas de escandallos, etiquetas, facturas e historial" meeting="false" start="2027-02-04" duration="1" complete="0" expand="true">
+                <customproperty taskproperty-id="tpc0" value="false" />
+                <depend id="17" type="2" difference="0" hardness="Strong" />
+            </task>
+            <task id="20" uid="6fc2a710927844b0bf4e9c4736ff1d5f" name="Claves primarias, foráneas y relaciones" meeting="false" start="2027-02-04" duration="1" complete="0" expand="true">
+                <customproperty taskproperty-id="tpc0" value="false" />
+                <depend id="16" type="2" difference="0" hardness="Strong" />
+                <depend id="18" type="2" difference="0" hardness="Strong" />
+                <depend id="19" type="2" difference="0" hardness="Strong" />
+            </task>
+            <task id="21" uid="f444c857f28040bf8900f1fe19084300" name="Inserción de datos de prueba y comprobación" meeting="false" start="2027-02-05" duration="1" complete="0" expand="true">
+                <customproperty taskproperty-id="tpc0" value="false" />
+                <depend id="20" type="2" difference="0" hardness="Strong" />
+            </task>
+        </task>
+        <task id="22" uid="64e7acfc61594022a5750d2f2899ee63" name="4. Desarrollo del backend" meeting="false" start="2027-02-02" duration="6" complete="0" expand="true">
+            <customproperty taskproperty-id="tpc0" value="false" />
+            <task id="23" uid="99010dc1e41a4f03b86b44982c819f8a" name="Estructura inicial del backend y conexión con BBDD" meeting="false" start="2027-02-02" duration="1" complete="0" expand="true">
+                <customproperty taskproperty-id="tpc0" value="false" />
+                <depend id="15" type="2" difference="0" hardness="Strong" />
+                <depend id="10" type="2" difference="0" hardness="Strong" />
+            </task>
+            <task id="24" uid="5dd1565023b34a2d92cbc875d4cbae20" name="Autenticación y gestión de usuarios" meeting="false" start="2027-02-03" duration="1" complete="0" expand="true">
+                <notes>V1.0 - RF42 y RF43.</notes>
+                <customproperty taskproperty-id="tpc0" value="false" />
+                <depend id="16" type="2" difference="0" hardness="Strong" />
+                <depend id="23" type="2" difference="0" hardness="Strong" />
+            </task>
+            <task id="25" uid="1990aa3a6c0345a082b12a35774bc89e" name="Permisos según perfiles profesionales" meeting="false" start="2027-02-04" duration="1" complete="0" expand="true">
+                <notes>V1.0 - RF44 a RF47.</notes>
+                <customproperty taskproperty-id="tpc0" value="false" />
+                <depend id="24" type="2" difference="0" hardness="Strong" />
+            </task>
+            <task id="26" uid="146a58fe29a54fb893cfb2343226bf05" name="Registro, consulta y validación de albaranes" meeting="false" start="2027-02-04" duration="2" complete="0" expand="true">
+                <notes>V1.0 - núcleo del MVP.</notes>
+                <customproperty taskproperty-id="tpc0" value="false" />
+                <depend id="17" type="2" difference="0" hardness="Strong" />
+                <depend id="23" type="2" difference="0" hardness="Strong" />
+            </task>
+            <task id="27" uid="6d8aa84ac16b4375b6efa1e9f610de8d" name="Confirmaciones, errores e historial de operaciones" meeting="false" start="2027-02-05" duration="1" complete="0" expand="true">
+                <notes>V1.0 - RF06, RF07 y RF50.</notes>
+                <customproperty taskproperty-id="tpc0" value="false" />
+                <depend id="26" type="2" difference="0" hardness="Strong" />
+            </task>
+            <task id="28" uid="2c5a8f719cc342a7988f34b7c0941317" name="Lógica de gestión de almacenes" meeting="false" start="2027-02-05" duration="2" complete="0" expand="true">
+                <notes>V1.1.</notes>
+                <customproperty taskproperty-id="tpc0" value="false" />
+                <depend id="18" type="2" difference="0" hardness="Strong" />
+                <depend id="26" type="2" difference="0" hardness="Strong" />
+            </task>
+            <task id="29" uid="5339a965202348f08bd35470852d104a" name="Lógica de escandallos y etiquetas" meeting="false" start="2027-02-05" duration="2" complete="0" expand="true">
+                <notes>V1.2.</notes>
+                <customproperty taskproperty-id="tpc0" value="false" />
+                <depend id="19" type="2" difference="0" hardness="Strong" />
+                <depend id="25" type="2" difference="0" hardness="Strong" />
+            </task>
+            <task id="30" uid="360cf5bfc613460c804b8402cc7325cb" name="Generación de documentos e informes PDF" meeting="false" start="2027-02-08" duration="1" complete="0" expand="true">
+                <notes>V1.3.</notes>
+                <customproperty taskproperty-id="tpc0" value="false" />
+                <depend id="28" type="2" difference="0" hardness="Strong" />
+                <depend id="29" type="2" difference="0" hardness="Strong" />
+            </task>
+            <task id="31" uid="ef0e05773c21454bac18d3fccffaa7d9" name="Creación y validación de facturas" meeting="false" start="2027-02-08" duration="2" complete="0" expand="true">
+                <notes>V1.4.</notes>
+                <customproperty taskproperty-id="tpc0" value="false" />
+                <depend id="26" type="2" difference="0" hardness="Strong" />
+            </task>
+        </task>
+        <task id="32" uid="6d8888a120c244218723c92f6757d553" name="5. Desarrollo del frontend" meeting="false" start="2027-02-02" duration="6" complete="0" expand="true">
+            <customproperty taskproperty-id="tpc0" value="false" />
+            <task id="33" uid="c92c65ed588744fb84b76a135a9d93d4" name="Estructura principal, navegación y diseño común" meeting="false" start="2027-02-02" duration="1" complete="0" expand="true">
+                <customproperty taskproperty-id="tpc0" value="false" />
+                <depend id="7" type="2" difference="0" hardness="Strong" />
+                <depend id="10" type="2" difference="0" hardness="Strong" />
+            </task>
+            <task id="34" uid="0a80a5913f944d02b1b53148aa4f8c5f" name="Pantalla de inicio de sesión y vistas por perfil" meeting="false" start="2027-02-03" duration="1" complete="0" expand="true">
+                <notes>V1.0.</notes>
+                <customproperty taskproperty-id="tpc0" value="false" />
+                <depend id="33" type="2" difference="0" hardness="Strong" />
+                <depend id="24" type="2" difference="0" hardness="Strong" />
+            </task>
+            <task id="35" uid="165538e0d13649a8b9278fecbbac8423" name="Formulario y listado de albaranes" meeting="false" start="2027-02-04" duration="2" complete="0" expand="true">
+                <notes>V1.0.</notes>
+                <customproperty taskproperty-id="tpc0" value="false" />
+                <depend id="34" type="2" difference="0" hardness="Strong" />
+                <depend id="26" type="2" difference="0" hardness="Strong" />
+            </task>
+            <task id="36" uid="6d997bfb7e994cd6b3fc215f0f950f40" name="Interfaces de consulta y búsqueda de almacenes" meeting="false" start="2027-02-05" duration="2" complete="0" expand="true">
+                <notes>V1.1.</notes>
+                <customproperty taskproperty-id="tpc0" value="false" />
+                <depend id="35" type="2" difference="0" hardness="Strong" />
+                <depend id="28" type="2" difference="0" hardness="Strong" />
+            </task>
+            <task id="37" uid="f00267fda50c42ddb1f888177e836f5f" name="Interfaces de escandallos y etiquetas" meeting="false" start="2027-02-05" duration="2" complete="0" expand="true">
+                <notes>V1.2.</notes>
+                <customproperty taskproperty-id="tpc0" value="false" />
+                <depend id="35" type="2" difference="0" hardness="Strong" />
+                <depend id="29" type="2" difference="0" hardness="Strong" />
+            </task>
+            <task id="38" uid="956ad52449db41b1a7413baa0932c09f" name="Sección documental, impresión y descarga PDF" meeting="false" start="2027-02-08" duration="1" complete="0" expand="true">
+                <notes>V1.3.</notes>
+                <customproperty taskproperty-id="tpc0" value="false" />
+                <depend id="37" type="2" difference="0" hardness="Strong" />
+                <depend id="30" type="2" difference="0" hardness="Strong" />
+            </task>
+            <task id="39" uid="cf418967488b400f9a7733d15a2ccb5e" name="Interfaz de creación y consulta de facturas" meeting="false" start="2027-02-08" duration="2" complete="0" expand="true">
+                <notes>V1.4.</notes>
+                <customproperty taskproperty-id="tpc0" value="false" />
+                <depend id="35" type="2" difference="0" hardness="Strong" />
+                <depend id="31" type="2" difference="0" hardness="Strong" />
+            </task>
+            <task id="40" uid="75dedccced3d4f7aba56d3490a2bb9ad" name="Mensajes de validación, confirmación y error" meeting="false" start="2027-02-05" duration="1" complete="0" expand="true">
+                <customproperty taskproperty-id="tpc0" value="false" />
+                <depend id="35" type="2" difference="0" hardness="Strong" />
+                <depend id="27" type="2" difference="0" hardness="Strong" />
+            </task>
+        </task>
+        <task id="41" uid="95dca15dfe1f43b88e21dc2fd31e89d1" name="6. Integración de componentes" meeting="false" start="2027-02-05" duration="2" complete="0" expand="true">
+            <customproperty taskproperty-id="tpc0" value="false" />
+            <task id="42" uid="24a323c2f6c748efbb0b5b0532594604" name="Integración del frontend con el backend" meeting="false" start="2027-02-05" duration="1" complete="0" expand="true">
+                <customproperty taskproperty-id="tpc0" value="false" />
+                <depend id="35" type="2" difference="0" hardness="Strong" />
+                <depend id="27" type="2" difference="0" hardness="Strong" />
+            </task>
+            <task id="43" uid="5f010beab2f84c6e813bfd156c5e129a" name="Comprobación de operaciones con la base de datos" meeting="false" start="2027-02-08" duration="1" complete="0" expand="true">
+                <customproperty taskproperty-id="tpc0" value="false" />
+                <depend id="21" type="2" difference="0" hardness="Strong" />
+                <depend id="42" type="2" difference="0" hardness="Strong" />
+            </task>
+            <task id="44" uid="bb53f619e153453a8d44455d57c87370" name="Verificación de despliegue en el servidor" meeting="false" start="2027-02-08" duration="1" complete="0" expand="true">
+                <customproperty taskproperty-id="tpc0" value="false" />
+                <depend id="13" type="2" difference="0" hardness="Strong" />
+                <depend id="42" type="2" difference="0" hardness="Strong" />
+            </task>
+        </task>
+        <task id="45" uid="ecf5a7e1e3c442b08f96b9813f95393b" name="7. Pruebas y corrección de errores" meeting="false" start="2027-02-08" duration="2" complete="0" expand="true">
+            <customproperty taskproperty-id="tpc0" value="false" />
+            <task id="46" uid="5cf0d1d2bec840cd8bf788f2fe9c395d" name="Pruebas de autenticación y permisos" meeting="false" start="2027-02-08" duration="1" complete="0" expand="true">
+                <customproperty taskproperty-id="tpc0" value="false" />
+                <depend id="25" type="2" difference="0" hardness="Strong" />
+                <depend id="34" type="2" difference="0" hardness="Strong" />
+                <depend id="42" type="2" difference="0" hardness="Strong" />
+            </task>
+            <task id="47" uid="4dbfd695c2ff47cab1df33eede518a18" name="Pruebas de registro, consulta y validación de albaranes" meeting="false" start="2027-02-08" duration="1" complete="0" expand="true">
+                <customproperty taskproperty-id="tpc0" value="false" />
+                <depend id="35" type="2" difference="0" hardness="Strong" />
+                <depend id="42" type="2" difference="0" hardness="Strong" />
+            </task>
+            <task id="48" uid="7936cd49d9bb44f18a72e30c7523f550" name="Pruebas de almacenes, escandallos y etiquetas" meeting="false" start="2027-02-09" duration="1" complete="0" expand="true">
+                <customproperty taskproperty-id="tpc0" value="false" />
+                <depend id="36" type="2" difference="0" hardness="Strong" />
+                <depend id="37" type="2" difference="0" hardness="Strong" />
+            </task>
+            <task id="49" uid="a98e627216864509a305f505e1f57316" name="Pruebas de documentos PDF y facturas" meeting="false" start="2027-02-09" duration="1" complete="0" expand="true">
+                <customproperty taskproperty-id="tpc0" value="false" />
+                <depend id="38" type="2" difference="0" hardness="Strong" />
+                <depend id="39" type="2" difference="0" hardness="Strong" />
+            </task>
+            <task id="50" uid="4b090f21c2dc4ee995f0a9fc4a6e3615" name="Corrección de errores y comprobación final" meeting="false" start="2027-02-09" duration="1" complete="0" expand="true">
+                <customproperty taskproperty-id="tpc0" value="false" />
+                <depend id="46" type="2" difference="0" hardness="Strong" />
+                <depend id="47" type="2" difference="0" hardness="Strong" />
+                <depend id="48" type="2" difference="0" hardness="Strong" />
+                <depend id="49" type="2" difference="0" hardness="Strong" />
+            </task>
+        </task>
+        <task id="51" uid="8de4ef5966ea43cb92e217dd18c4dc1c" name="8. Documentación y entrega" meeting="false" start="2027-02-09" duration="1" complete="0" expand="true">
+            <customproperty taskproperty-id="tpc0" value="false" />
+            <task id="52" uid="76ad8f214c2e48198eff3e0b51788793" name="Documentación técnica y preparación de entrega" meeting="false" start="2027-02-09" duration="1" complete="0" expand="true">
+                <customproperty taskproperty-id="tpc0" value="false" />
+                <depend id="50" type="2" difference="0" hardness="Strong" />
+            </task>
+            <task id="53" uid="964831525c9d4ddca030c1f99af944f9" name="Despliegue y verificación final de la aplicación" meeting="false" start="2027-02-09" duration="1" complete="0" expand="true">
+                <customproperty taskproperty-id="tpc0" value="false" />
+                <depend id="44" type="2" difference="0" hardness="Strong" />
+                <depend id="50" type="2" difference="0" hardness="Strong" />
+            </task>
+        </task>
+        <task id="54" uid="f4251b941f6540f0b891facaa36bfeb6" name="9. Reserva para imprevistos" meeting="false" start="2027-02-09" duration="1" complete="0" expand="true">
+            <customproperty taskproperty-id="tpc0" value="false" />
+            <task id="55" uid="2708b59e15184d54a22a4c887b7ab5b8" name="Reserva de tiempo para imprevistos (10 %)" meeting="false" start="2027-02-09" duration="1" complete="0" expand="true">
+                <notes>Reserva orientativa. Ajustar al esfuerzo real calculado.</notes>
+                <customproperty taskproperty-id="tpc0" value="false" />
+                <depend id="52" type="2" difference="0" hardness="Strong" />
+            </task>
+        </task>
+        <task id="56" uid="96df66067cb946c29cd9c9108dbc6df4" name="Hito V1.0 - MVP: gestión básica de recepciones" meeting="true" start="2027-02-05" duration="0" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+            <notes>Hito de entrega según el plan de versiones; validar el alcance y la fecha.</notes>
+            <customproperty taskproperty-id="tpc0" value="false" />
+            <depend id="24" type="2" difference="0" hardness="Strong" />
+            <depend id="25" type="2" difference="0" hardness="Strong" />
+            <depend id="26" type="2" difference="0" hardness="Strong" />
+            <depend id="35" type="2" difference="0" hardness="Strong" />
+            <depend id="27" type="2" difference="0" hardness="Strong" />
+        </task>
+        <task id="57" uid="ee09c8cad7804b1b83d81697ef391149" name="Hito V1.1 - Gestión de almacenes" meeting="true" start="2027-02-08" duration="0" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+            <notes>Hito de entrega según el plan de versiones; validar el alcance y la fecha.</notes>
+            <customproperty taskproperty-id="tpc0" value="false" />
+            <depend id="28" type="2" difference="0" hardness="Strong" />
+            <depend id="36" type="2" difference="0" hardness="Strong" />
+        </task>
+        <task id="58" uid="26f3bb950b484c0788bf1310295d041c" name="Hito V1.2 - Escandallos y etiquetas" meeting="true" start="2027-02-08" duration="0" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+            <notes>Hito de entrega según el plan de versiones; validar el alcance y la fecha.</notes>
+            <customproperty taskproperty-id="tpc0" value="false" />
+            <depend id="29" type="2" difference="0" hardness="Strong" />
+            <depend id="37" type="2" difference="0" hardness="Strong" />
+        </task>
+        <task id="59" uid="d0df4b6549ed444e9e5b5e33a9ffde8c" name="Hito V1.3 - Gestión documental y PDF" meeting="true" start="2027-02-09" duration="0" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+            <notes>Hito de entrega según el plan de versiones; validar el alcance y la fecha.</notes>
+            <customproperty taskproperty-id="tpc0" value="false" />
+            <depend id="30" type="2" difference="0" hardness="Strong" />
+            <depend id="38" type="2" difference="0" hardness="Strong" />
+        </task>
+        <task id="60" uid="8a1eefb9d7044ffdbc714b729432dfec" name="Hito V1.4 - Gestión de facturas" meeting="true" start="2027-02-09" duration="0" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+            <notes>Hito de entrega según el plan de versiones; validar el alcance y la fecha.</notes>
+            <customproperty taskproperty-id="tpc0" value="false" />
+            <depend id="31" type="2" difference="0" hardness="Strong" />
+            <depend id="39" type="2" difference="0" hardness="Strong" />
+        </task>
+        <task id="61" uid="3661489a5f0548e3a821bd3cc04fa953" name="Hito final - Entrega del proyecto" meeting="true" start="2027-02-09" duration="0" complete="0" expand="true" cost-manual-value="0" cost-calculated="false">
+            <notes>Hito de entrega según el plan de versiones; validar el alcance y la fecha.</notes>
+            <customproperty taskproperty-id="tpc0" value="false" />
+            <depend id="52" type="2" difference="0" hardness="Strong" />
+            <depend id="53" type="2" difference="0" hardness="Strong" />
+            <depend id="55" type="2" difference="0" hardness="Strong" />
+        </task>
+    </tasks>
+    <resources>
+        <resource id="0" name="Sergio Garcia" function="Default:1" contacts="" phone="" />
+        <resource id="1" name="Roberto Saínz" function="Default:1" contacts="" phone="" />
+        <resource id="2" name="Oriol Fernandéz" function="Default:1" contacts="" phone="" />
+        <resource id="3" name="Saul García" function="Default:1" contacts="" phone="" />
+    </resources>
+    <allocations>
+        <allocation task-id="2" resource-id="3" function="Default:1" responsible="true" load="20" />
+        <allocation task-id="3" resource-id="3" function="Default:1" responsible="true" load="20" />
+        <allocation task-id="4" resource-id="3" function="Default:1" responsible="true" load="20" />
+        <allocation task-id="5" resource-id="0" function="Default:1" responsible="true" load="25" />
+        <allocation task-id="6" resource-id="2" function="Default:1" responsible="true" load="33" />
+        <allocation task-id="7" resource-id="1" function="Default:1" responsible="true" load="25" />
+        <allocation task-id="8" resource-id="3" function="Default:1" responsible="true" load="20" />
+        <allocation task-id="10" resource-id="2" function="Default:1" responsible="true" load="33" />
+        <allocation task-id="11" resource-id="2" function="Default:1" responsible="true" load="33" />
+        <allocation task-id="12" resource-id="2" function="Default:1" responsible="true" load="33" />
+        <allocation task-id="13" resource-id="2" function="Default:1" responsible="true" load="33" />
+        <allocation task-id="15" resource-id="2" function="Default:1" responsible="true" load="33" />
+        <allocation task-id="16" resource-id="2" function="Default:1" responsible="true" load="33" />
+        <allocation task-id="17" resource-id="2" function="Default:1" responsible="true" load="33" />
+        <allocation task-id="18" resource-id="2" function="Default:1" responsible="true" load="33" />
+        <allocation task-id="19" resource-id="2" function="Default:1" responsible="true" load="33" />
+        <allocation task-id="20" resource-id="2" function="Default:1" responsible="true" load="33" />
+        <allocation task-id="21" resource-id="2" function="Default:1" responsible="true" load="33" />
+        <allocation task-id="23" resource-id="0" function="Default:1" responsible="true" load="25" />
+        <allocation task-id="24" resource-id="0" function="Default:1" responsible="true" load="25" />
+        <allocation task-id="25" resource-id="0" function="Default:1" responsible="true" load="25" />
+        <allocation task-id="26" resource-id="0" function="Default:1" responsible="true" load="25" />
+        <allocation task-id="27" resource-id="0" function="Default:1" responsible="true" load="25" />
+        <allocation task-id="28" resource-id="0" function="Default:1" responsible="true" load="25" />
+        <allocation task-id="29" resource-id="0" function="Default:1" responsible="true" load="25" />
+        <allocation task-id="30" resource-id="0" function="Default:1" responsible="true" load="25" />
+        <allocation task-id="31" resource-id="0" function="Default:1" responsible="true" load="25" />
+        <allocation task-id="33" resource-id="1" function="Default:1" responsible="true" load="25" />
+        <allocation task-id="34" resource-id="1" function="Default:1" responsible="true" load="25" />
+        <allocation task-id="35" resource-id="1" function="Default:1" responsible="true" load="25" />
+        <allocation task-id="36" resource-id="1" function="Default:1" responsible="true" load="25" />
+        <allocation task-id="37" resource-id="1" function="Default:1" responsible="true" load="25" />
+        <allocation task-id="38" resource-id="1" function="Default:1" responsible="true" load="25" />
+        <allocation task-id="39" resource-id="1" function="Default:1" responsible="true" load="25" />
+        <allocation task-id="40" resource-id="1" function="Default:1" responsible="true" load="25" />
+        <allocation task-id="42" resource-id="3" function="Default:1" responsible="true" load="20" />
+        <allocation task-id="43" resource-id="2" function="Default:1" responsible="true" load="33" />
+        <allocation task-id="44" resource-id="2" function="Default:1" responsible="true" load="33" />
+        <allocation task-id="46" resource-id="3" function="Default:1" responsible="true" load="20" />
+        <allocation task-id="47" resource-id="3" function="Default:1" responsible="true" load="20" />
+        <allocation task-id="48" resource-id="3" function="Default:1" responsible="true" load="20" />
+        <allocation task-id="49" resource-id="3" function="Default:1" responsible="true" load="20" />
+        <allocation task-id="50" resource-id="3" function="Default:1" responsible="true" load="20" />
+        <allocation task-id="52" resource-id="3" function="Default:1" responsible="true" load="20" />
+        <allocation task-id="53" resource-id="2" function="Default:1" responsible="true" load="33" />
+        <allocation task-id="55" resource-id="3" function="Default:1" responsible="true" load="20" />
+    </allocations>
+    <vacations />
+    <previous />
+    <roles roleset-name="Default">
+        <role id="0" name="Desarrollo backend" />
+        <role id="1" name="Desarrollo frontend" />
+        <role id="2" name="Base de datos y sistemas" />
+        <role id="3" name="Análisis, integración y pruebas" />
+    </roles>
+</project>
